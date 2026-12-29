@@ -1,5 +1,7 @@
 # socialscrape-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-socialscraper-socialscrape-mcp-93c8f112/badge.svg)](https://www.tensorblock.co/mcp/servers/github-socialscraper-socialscrape-mcp-93c8f112)
+
 The SocialScrape MCP server: social media data (profiles, posts, comments, search, ads,
 transcripts) for Claude, ChatGPT, Cursor and any other MCP client. SocialScrape hosts this server at `https://api.socialscrape.dev/mcp`; this package is the same server to run on your own machine.
 
